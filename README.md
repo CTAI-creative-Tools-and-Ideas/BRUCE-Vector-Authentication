@@ -1,4 +1,4 @@
-# BRUCE v4 and BRUCE Auth v1
+# BRUCE Vector Authentication
 
 BRUCE is a C++20 numerical project engine with a command-line interface. It loads axis definitions, immutable integer-vector states and transition rules from JSON; it can inspect, calculate, append changes and export a human-readable snapshot. A separate, optional **experimental local** authentication addon uses Libsodium and filesystem-backed secret records. The two components do not share a credential store or use the supplied numerical project for authentication.
 
